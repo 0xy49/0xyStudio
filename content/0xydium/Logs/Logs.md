@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-10-22T13:06:02.826Z
-modified: 2026-11-28T13:02:47.145Z
-published: 2026-11-28T13:02:47.145Z
+modified: 2026-11-28T13:11:08.711Z
+published: 2026-11-28T13:11:08.711Z
 outgoing_links: "[[Mojang.base]]"
 ---
 
@@ -352,7 +352,7 @@ outgoing_links: "[[Mojang.base]]"
 > - Living Wind: strong wind leans lanterns past 24° again
 > - fixed the F9/F10 overlay keys on NeoForge 26.3
 
-> [!note]- The Roads More Travelled \[TRMT] 0.6
+> [!note]- The Roads More Travelled (TRMT) 0.6
 > **New Features**
 >
 > - **Snow erosion.** Walking through snow wears it down and leaves trails.
