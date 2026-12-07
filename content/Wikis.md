@@ -9,7 +9,7 @@ outgoing_links: "[[Mojang.base]]"
 8 wikis
 [Iron's Spells & Spellbooks](https://iron.wiki/)
 [Iron's Gems & Jewelry](https://ironsjewelry.wiki/)
-[L\_Ender's Cataclysm](https://en.namu.wiki/w/L_Ender's%20Cataclysm)
+[L_Ender's Cataclysm](https://en.namu.wiki/w/L_Ender's%20Cataclysm)
 [Farmer's Delight](https://en.namu.wiki/w/Farmer's%20Delight)
 [KubeJS](https://kubejs.com/wiki)
 [FancyMenu](https://docs.fancymenu.net/)
