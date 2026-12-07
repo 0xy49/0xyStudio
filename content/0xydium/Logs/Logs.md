@@ -1,17 +1,17 @@
 ---
 publish: true
 created: 2026-10-22T13:06:02.826Z
-modified: 2026-12-03T18:46:29.693Z
-published: 2026-12-03T18:46:29.693Z
+modified: 2026-12-07T13:34:03.349Z
+published: 2026-12-07T13:34:03.349Z
 outgoing_links: "[[Mojang.base]]"
 ---
 
 # 03/12/26
 
-> [!note]- [EMF] Entity Model Features 3.3.15
+> [!note]- (EMF) Entity Model Features 3.3.15
 > - fixed vanilla parts, not declared in the jem file, not rendering in 3.3.13
 
-> [!note]- [ETF] Entity Texture Features 7.2.8
+> [!note]- (ETF) Entity Texture Features 7.2.8
 > - readded original Forge support for 26.x
 > - fixed a skin feature tool crash
 > - fixed crash with older skin shuffle versions e.g. 1.21.1 (just the crash, some functionality of skin shuffle might be broken)
